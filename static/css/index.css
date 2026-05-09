@@ -1,0 +1,16 @@
+.body{
+    background-color: aquamarine;
+}
+.bgcontainer{
+    background-color: aquamarine;
+}
+.mycontainer{
+height: 100vh;
+}
+
+.table{
+    background: linear-gradient(to right,rgb(214, 238, 186),rgba(72, 255, 0, 0.685));
+}
+.formcontainer{
+    background-color: aqua;
+}
